@@ -1,0 +1,20 @@
+# Student Marks Analysis
+
+# Step 1: Data (Student name + Marks)
+students = {
+    "Amit": [78, 85, 90],
+    "Neha": [55, 60, 58],
+    "Priya": [92, 88, 95],
+    "Rahul": [40, 38, 45],
+    "Bhumika":[22, 65, 78]
+}
+
+# Step 2: Function to calculate average
+def calculate_average(marks):
+    return sum(marks) / len(marks)
+
+# Step 3: Analyze students
+for name, marks in students.items():
+    avg = calculate_average(marks)
+    result = "Pass" if avg >= 60 else "Fail"
+    print(f"{name} -> Average: {avg:.2f}, Result: {result}")
